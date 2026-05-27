@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Adaptadores</string>
+    <string name="titulo_categoria">Elige una categoría</string>
+    <string name="subtitulo_categoria">Selecciona Carros para ver el catálogo</string>
+    <string name="btn_carros">Carros</string>
+    <string name="desc_imagen_auto">Imagen del automóvil</string>
+</resources>

@@ -1,0 +1,5 @@
+<resources>
+    <style name="Theme.Adaptadores" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="android:windowBackground">@color/fondo_pantalla</item>
+    </style>
+</resources>

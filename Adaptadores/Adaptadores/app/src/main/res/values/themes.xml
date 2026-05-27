@@ -1,0 +1,9 @@
+<resources>
+    <style name="Theme.Adaptadores" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorPrimary">#1976D2</item>
+        <item name="colorPrimaryDark">#1565C0</item>
+        <item name="colorAccent">#1976D2</item>
+        <item name="android:windowBackground">@color/fondo_pantalla</item>
+        <item name="android:statusBarColor">#1565C0</item>
+    </style>
+</resources>
