@@ -7,7 +7,6 @@ import androidx.recyclerview.widget.LinearLayoutManager;
 import androidx.recyclerview.widget.RecyclerView;
 
 import com.example.adaptadores.Clases.Auto;
-import com.example.adaptadores.Clases.CarrosApi;
 import com.example.adaptadores.adaptadores.AutoAdaptador;
 
 import java.util.ArrayList;
@@ -18,6 +17,20 @@ public class MainActivity extends AppCompatActivity {
     RecyclerView rcvPersonajes;
     List<Auto> listPersonajes = new ArrayList<>();
 
+
+    private static final String BMW_IMG_1 =
+            "https://images.pexels.com/photos/116675/pexels-photo-116675.jpeg?auto=compress&cs=tinysrgb&w=600";
+    private static final String BMW_IMG_2 =
+            "https://images.pexels.com/photos/2127738/pexels-photo-2127738.jpeg?auto=compress&cs=tinysrgb&w=600";
+    private static final String TOYOTA_IMG_1 =
+            "https://images.pexels.com/photos/162553/pexels-photo-162553.jpeg?auto=compress&cs=tinysrgb&w=600";
+    private static final String TOYOTA_IMG_2 =
+            "https://images.pexels.com/photos/112460/pexels-photo-112460.jpeg?auto=compress&cs=tinysrgb&w=600";
+    private static final String FORD_IMG_1 =
+            "https://images.pexels.com/photos/1592384/pexels-photo-1592384.jpeg?auto=compress&cs=tinysrgb&w=600";
+    private static final String FORD_IMG_2 =
+            "https://images.pexels.com/photos/2445548/pexels-photo-2445548.jpeg?auto=compress&cs=tinysrgb&w=600";
+
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
@@ -25,30 +38,9 @@ public class MainActivity extends AppCompatActivity {
 
         rcvPersonajes = findViewById(R.id.rcvPersonajes);
 
-        // Mismo patrón que Rick and Morty: URL de imagen de API + datos del ítem
-        Auto per1 = new Auto(
-                CarrosApi.bmwImagen1(),
-                CarrosApi.bmwImagen2(),
-                "3 Series",
-                "BMW",
-                "Gris",
-                "1540 kg");
-
-        Auto per2 = new Auto(
-                CarrosApi.toyotaImagen1(),
-                CarrosApi.toyotaImagen2(),
-                "Corolla",
-                "Toyota",
-                "Blanco",
-                "1330 kg");
-
-        Auto per3 = new Auto(
-                CarrosApi.fordImagen1(),
-                CarrosApi.fordImagen2(),
-                "Mustang",
-                "Ford",
-                "Rojo",
-                "1655 kg");
+        Auto per1 = new Auto(BMW_IMG_1, BMW_IMG_2, "3 Series", "BMW", "Gris", "1540 kg");
+        Auto per2 = new Auto(TOYOTA_IMG_1, TOYOTA_IMG_2, "Corolla", "Toyota", "Blanco", "1330 kg");
+        Auto per3 = new Auto(FORD_IMG_1, FORD_IMG_2, "Mustang", "Ford", "Rojo", "1655 kg");
 
         listPersonajes.add(per1);
         listPersonajes.add(per2);
